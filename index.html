@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Orlando Pereira — pereira.is-a.dev</title>
+<meta name="description" content="Página pessoal de Orlando Pereira: projetos, tecnologia, automação e música.">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: radial-gradient(1000px 600px at 80% -10%, #1d2b53 0%, #0b0f1a 55%);
+    color: #e8ecf4; min-height: 100vh;
+    display: flex; align-items: center; justify-content: center; padding: 24px;
+  }
+  main { max-width: 640px; width: 100%; }
+  .tag {
+    display: inline-block; font-size: 13px; letter-spacing: .12em; text-transform: uppercase;
+    color: #8fd3ff; border: 1px solid #2b4a6b; border-radius: 999px; padding: 6px 14px; margin-bottom: 20px;
+  }
+  h1 { font-size: clamp(34px, 7vw, 54px); line-height: 1.05; margin-bottom: 14px; }
+  h1 span { color: #8fd3ff; }
+  p.lead { font-size: 18px; line-height: 1.6; color: #b9c4d8; margin-bottom: 28px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; margin-bottom: 28px; }
+  .card {
+    background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.09);
+    border-radius: 16px; padding: 18px;
+  }
+  .card h2 { font-size: 16px; margin-bottom: 8px; }
+  .card p { font-size: 14px; line-height: 1.55; color: #a7b3c9; }
+  footer { font-size: 13px; color: #6f7d97; }
+  footer code { color: #8fd3ff; }
+</style>
+</head>
+<body>
+<main>
+  <span class="tag">Página pessoal</span>
+  <h1>Orlando <span>Pereira</span></h1>
+  <p class="lead">
+    Construo e testo projetos com tecnologia: automação, inteligência artificial
+    rodando local e na nuvem, e música feita com modelos abertos. Este é o meu
+    canto pessoal na internet, em desenvolvimento contínuo.
+  </p>
+  <section class="cards">
+    <div class="card">
+      <h2>Projetos &amp; automação</h2>
+      <p>Agentes, integrações e ferramentas para tirar trabalho repetitivo da frente.</p>
+    </div>
+    <div class="card">
+      <h2>IA local e GPU</h2>
+      <p>Testes com modelos abertos, quantização e o que cabe de verdade em cada máquina.</p>
+    </div>
+    <div class="card">
+      <h2>Música</h2>
+      <p>Faixas pesadas e curtas, letra original, geradas e produzidas com IA.</p>
+    </div>
+  </section>
+  <footer>pereira.is-a.dev · página pessoal, sem fins comerciais</footer>
+</main>
+</body>
+</html>
